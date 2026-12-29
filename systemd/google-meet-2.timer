@@ -1,0 +1,11 @@
+[Unit]
+Description=Google Meet 2.0 - invitation timer
+
+[Timer]
+OnActiveSec=15s
+OnUnitInactiveSec=60s
+AccuracySec=3s
+Unit=google-meet-2.service
+
+[Install]
+WantedBy=timers.target

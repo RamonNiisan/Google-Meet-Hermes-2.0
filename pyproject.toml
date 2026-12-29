@@ -1,0 +1,20 @@
+[project]
+name = "google-meet-hermes-2"
+version = "2.0.1"
+description = "Google-Meet-Hermes 2.0: independent MIT-licensed Hermes Agent plugin"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Google-Meet-Hermes 2.0 contributors" }]
+requires-python = ">=3.11"
+dependencies = [
+  "psutil>=5.9",
+  "playwright==1.64.0; sys_platform != 'android'",
+  "websockets==15.0.1; sys_platform != 'android'",
+]
+
+[project.optional-dependencies]
+invites = ["google-auth>=2", "google-auth-oauthlib>=1", "google-api-python-client>=2"]
+presentation = ["Pillow>=10"]
+
+[project.urls]
+Upstream = "https://github.com/NousResearch/hermes-official-plugins/tree/main/google-meet"

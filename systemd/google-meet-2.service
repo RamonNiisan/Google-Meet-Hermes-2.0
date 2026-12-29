@@ -1,0 +1,11 @@
+[Unit]
+Description=Google Meet 2.0 - check approved invitations
+
+[Service]
+Type=exec
+ExitType=cgroup
+UMask=0077
+ExecStart=%h/.local/bin/hermes meet invites sync
+RuntimeMaxSec=125min
+TimeoutStopSec=25s
+StandardOutput=null
